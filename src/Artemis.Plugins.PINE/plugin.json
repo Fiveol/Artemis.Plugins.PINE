@@ -1,6 +1,6 @@
 {
     "Guid": "B6BE75FF-551F-4E29-87EF-9EB1389A4FF2",
-    "Name": "Plugin Name",
+    "Name": "PINE GSI",
     "Description": "Plugin Description",
     "Author": "",
     "Website": "",
@@ -11,5 +11,5 @@
     "AutoEnableProperties": true,
     "RequiresAdmin": false,
     "Platforms": "Windows,Linux,OSX",
-    "Api": "1.0.0"
+    "MinimumVersion": "1.2025.1222.3"
 }
